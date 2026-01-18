@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>M Restaurant</title>
+        <style>
+            body {
+                background-color: rgb(240, 205, 210);
+            }
+
+            hr {
+                height: 5px;
+                background-color: white;
+                border: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <img src="" alt="header-img">
+            <h1>M Restaurant</h1>
+            <nav>
+                <ul>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#order">Order form</a></li>
+                </ul>
+            </nav>
+        </header>
+        <br>
+        <hr>
+        <main>
+            <section id="menu">
+            <h2>Menu</h2>
+            <article>
+                <img src="https://mosso.pl/wp-content/uploads/2019/01/sushi.jpg" alt="sushi" width="300">
+                <h3>1. Sushi</h3>
+                <p>Zestaw sushi dla dwojga. Zestaw podawany z imbirem, wasabi i sosem sojowym. Cena: <i>49.99zł.</i></p>
+            </article>
+            <br><br>
+            <article>
+                <img src="https://pudercukier.pl/12666-large_default/mieszanka-do-makaronikow-fun-cakes-300-g-makaroniki-ciasteczka-migdalowe.jpg" alt="makaroniki" width="300" height="200">
+                <h3>2. Makaroniki</h3>
+                <p>Zestaw makaroników. Świetny deser pochodzący z Włoch. Cena: <i>30.00zł.</i></p>
+            </article>
+            <br><br>
+            <article>
+                <img src="https://uwielbiam.pl/_next/image?url=https%3A%2F%2Fsaproduwielbiaplmmedia.blob.core.windows.net%2Fmedia%2Frecipes%2Fimages%2F1699976955262.jpeg&w=2048&q=75" alt="mohito" width="300" height="200">
+                <h3>3. Mojito</h3>
+                <p>Zimny napój z cytryna i liminką. Możliwość podania z lodem. Cena: <i>9.99zł</i></p>
+            </article>
+            </section>
+            <br>
+            <hr>
+            <br>
+            <section id="order">
+                <h2>Formularz zamówienia</h2>
+                <form>
+                    <label for="zam">Twoje zamówienie:</label><br>
+                    <input type="text" id="zam" required>
+                    <br><br>
+                    Dodatki: <br>
+                    <input type="checkbox" id="1"><label for="1">Rolka sushi (+<i>14.99zł</i>)</label><br>
+                    <input type="checkbox" id="2"><label for="2">5 makaroników (+<i>9.99zł</i>)</label><br>
+                    <input type="checkbox" id="3"><label for="3">Mojito (+<i>9.99zł</i>)</label>
+                    <br><br>
+                    <label for="zyc">Specjalne życzenia:</label><br>
+                    <textarea id="zyc" maxlength="100" placeholder="Twoje życzenia..." rows="10" cols="30"></textarea>
+                    <br><br>
+                    <input type="submit" value="Przejdź do kasy">
+                </form>
+            </section>
+        </main>
+        <br>
+        <hr>
+        <footer>
+            <p>Wykonane z miłością przez: Borys</p>
+        </footer>
+    </body>
+</html>
